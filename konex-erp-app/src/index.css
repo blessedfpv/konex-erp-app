@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* La factura se imprime en A4 sin la interfaz alrededor. */
+@media print {
+  .konex-noprint { display: none !important; }
+  body { background: #fff; }
+  @page { size: A4; margin: 12mm; }
+}
